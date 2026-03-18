@@ -1,6 +1,6 @@
-# tic-tac-toe-good
+# tic-tac-toe
 
-A skeleton Go project for the professional Go practices exercise.
+A Go project for the professional Go practices exercise.
 
 ## Structure
 
